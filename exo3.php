@@ -6,7 +6,7 @@ $max=$notes[0];
 for ($i= 0; $i < count($notes); $i++) { 
     $s= $s+ $notes[$i];
 }
-    echo "la somme est: $s";
+    echo "la somme des notes est: $s";
 echo "<br>";
 for ($i= 0; $i < count($notes); $i++) { 
     $m= $s/ count($notes);
