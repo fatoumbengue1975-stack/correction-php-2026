@@ -7,13 +7,13 @@ echo "<h3>le dernier jour est:  \n </h3>" ,  $jours[4];
 echo "<br>";
 echo "<br>";
 
-echo " <h3>Tout les jours sont: <br> </h3>";
+echo " <h3> les jours de la semaine  sont: <br> </h3>";
 echo "<br>";
 
 
 for ($i=0; $i <5 ; $i++) { 
     echo $jours[$i];
-    echo "<br>";
+    echo "<br";
 
 }
 ?>
